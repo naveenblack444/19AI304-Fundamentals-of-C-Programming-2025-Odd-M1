@@ -40,7 +40,7 @@ int main()
 }
 ```
 # Output:
-<img width="510" height="217" alt="image" src="https://github.com/user-attachments/assets/2ea5d0a1-b3c9-4df3-b8b9-f3aa9ee277d6" />
+<img width="697" height="165" alt="image" src="https://github.com/user-attachments/assets/e2c08043-e492-41f3-91ed-f9b4b8f11f80" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -72,7 +72,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
-```#include <stdio.h>
+```
+#include <stdio.h>
 
 #define PI 3.14159
 
@@ -87,7 +88,7 @@ int main()
 }
 ```
 # Output:
-<img width="285" height="137" alt="image" src="https://github.com/user-attachments/assets/8356aa40-899e-4ae5-be6b-dcd7837f03ac" />
+<img width="696" height="80" alt="image" src="https://github.com/user-attachments/assets/276f607f-f54a-43cc-a95c-ec2bdd42fc99" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -131,7 +132,7 @@ int main()
 }
 ```
 # Output:
-<img width="300" height="143" alt="image" src="https://github.com/user-attachments/assets/5ae2829f-1204-4583-b3fb-3cf7a406e897" />
+<img width="700" height="140" alt="image" src="https://github.com/user-attachments/assets/cb633fda-d1b5-420c-9aa7-24258b0a7ce6" />
 
 # Result: 
 
@@ -201,7 +202,7 @@ int main()
 }
 ```
 # Output:
-<img width="427" height="572" alt="image" src="https://github.com/user-attachments/assets/289bb5c0-aa3f-4f49-b989-935a2fa16ce5" />
+<img width="696" height="500" alt="image" src="https://github.com/user-attachments/assets/4da23d2c-5d95-49ac-8156-5e6dbd12e8d5" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -269,7 +270,7 @@ int main()
 ```
 
 # Output:
-<img width="380" height="132" alt="image" src="https://github.com/user-attachments/assets/ec6056d1-f466-4008-be63-092eab4f8002" />
+<img width="696" height="103" alt="image" src="https://github.com/user-attachments/assets/540343b9-f696-4e82-8f80-caf185e97e85" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
